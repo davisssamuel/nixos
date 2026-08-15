@@ -6,6 +6,7 @@
     ./../../core/system.nix
     ./../../services/tailscale.nix
     ./../../services/zfs-auto-snapshot.nix
+	./../../services/minecraft/better-than-adventure-server.nix
   ];
 
   networking = {
