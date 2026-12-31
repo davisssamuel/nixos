@@ -14,12 +14,12 @@
 
   boot.zfs.forceImportRoot = true;
 
-  services.zfsAutoSync = {
-    enable = true;
-    remoteHost = vars.sync.remoteHost;
-    remoteDataset = vars.sync.remoteDataset;
-    localPrefix = vars.sync.localPrefix;
-  };
+  # services.zfsAutoSync = {
+  #   enable = true;
+  #   remoteHost = vars.sync.remoteHost;
+  #   remoteDataset = vars.sync.remoteDataset;
+  #   localPrefix = vars.sync.localPrefix;
+  # };
 
   services.openssh.knownHosts.${vars.sync.remoteHost} = {
     hostNames = [ vars.sync.remoteHost ];
