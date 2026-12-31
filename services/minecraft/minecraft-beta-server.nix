@@ -55,4 +55,3 @@ in
 
   networking.firewall.allowedTCPPorts = [ 25565 ];
 }
-

@@ -7,6 +7,7 @@
     neovim
     shfmt
     stylua
+    taplo
     tree-sitter
   ];
 }
