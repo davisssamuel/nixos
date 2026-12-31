@@ -6,6 +6,8 @@
     gcc
     git
     htop
+    nixd
+    nixfmt
     rustc
     stow
     tree

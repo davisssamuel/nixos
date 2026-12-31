@@ -30,8 +30,11 @@
 
   fileSystems."/".options = [ "noatime" ];
 
+  users.groups.${vars.users.sam.username} = { };
+
   users.users.${vars.users.sam.username} = {
     isNormalUser = true;
+    group = "${vars.users.sam.username}";
     extraGroups = [
       "wheel"
       "networkmanager"
@@ -39,11 +42,6 @@
     hashedPassword = vars.users.sam.hashedPassword;
     openssh.authorizedKeys.keys = [ vars.users.sam.macbookPublicKey ];
   };
-
-  # programs.zsh = {
-  #   enable = true;
-  #   autosuggestions.enable = true;
-  # };
 
   services.openssh = {
     settings = {
