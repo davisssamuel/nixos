@@ -5,7 +5,6 @@
     ./packages.nix
     ./../../core/system.nix
     ./../../services/tailscale.nix
-    ./../../services/zfs-auto-sync.nix
   ];
 
   networking = {
